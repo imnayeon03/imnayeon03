@@ -5,49 +5,49 @@
 </h3>
 
 <p align="center">
-  A passionate beginner who loves learning how to build complete web applications, from clean user interfaces to reliable backend systems and databases. Currently growing my skills one project at a time toward becoming a solid Fullstack Developer.
+  A passionate beginner who loves building complete web applications, from modern frontend frameworks to full-stack Laravel and Go backends. Learning something new every week and growing toward becoming a solid Fullstack Developer.
 </p>
 
 ---
 
 ### 💼 What I'm Currently Working On
 
-- 🌐 Building responsive websites with **HTML, CSS & JavaScript**.
-- ⚛️ Learning modern frontend development with **React.js**.
-- ⚙️ Creating simple backend APIs with **Node.js & Express**.
-- 🗄️ Practicing database design with **MySQL / PostgreSQL**.
-
----
-
-### 🌱 Currently Learning
-
-- Connecting frontend and backend into one complete application
-- Authentication & REST API best practices
-- Git workflow and clean code habits
+- 🎨 Building responsive interfaces with **HTML, CSS & CSS Frameworks**.
+- ⚛️ Exploring modern frontend frameworks: **React/Next.js, Vue/Nuxt & Svelte/SvelteKit**.
+- 🔥 Building full-stack apps with **Laravel Livewire & Laravel Inertia**.
+- ⚙️ Creating backend APIs with **Golang & Gin**.
 
 ---
 
 ### 💻 Technologies & Programming Languages
 
-#### ⚡ Frontend & Backend
-> *The main languages and frameworks I use to build web applications.*
+#### 🌐 Frontend
+> *Languages and frameworks I use to build user interfaces.*
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxt,svelte" />
 </p>
 
-#### 🗄️ Databases
-> *Where I learn to store and organize application data.*
+#### ⚙️ Backend & Full-Stack
+> *Where I build server-side logic and full-stack applications.*
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,go" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white" />
+  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white" />
 </p>
 
 #### 🛡️ Tools & Environments
 > *My daily drivers for version control and development.*
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
